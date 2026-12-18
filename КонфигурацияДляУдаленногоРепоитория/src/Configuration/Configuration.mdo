@@ -41,4 +41,5 @@
   <constants>Constant.Константа</constants>
   <constants>Constant.Константа1</constants>
   <catalogs>Catalog.Справочник</catalogs>
+  <catalogs>Catalog.Справочник1</catalogs>
 </mdclass:Configuration>
